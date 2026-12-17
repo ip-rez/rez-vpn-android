@@ -99,7 +99,7 @@ class RezAboutActivity : ComponentActivity() {
                             }
                             Spacer(Modifier.height(10.dp))
                             RezTextButton("Source code on GitHub", {
-                                runCatching { startActivity(Intent(Intent.ACTION_VIEW, Uri.parse("https://github.com/abapqlcm/rez-vpn-android"))) }
+                                runCatching { startActivity(Intent(Intent.ACTION_VIEW, Uri.parse("https://github.com/ip-rez/rez-vpn-android"))) }
                             }, color = RezColors.Muted2)
                             Spacer(Modifier.height(18.dp))
                         }

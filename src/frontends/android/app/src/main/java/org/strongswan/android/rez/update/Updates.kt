@@ -51,7 +51,7 @@ data class ReleaseInfo(
  * the app, hand the APK to the system installer (the user confirms there).
  */
 object Updates {
-    const val REPO = "abapqlcm/rez-vpn-android"
+    const val REPO = "ip-rez/rez-vpn-android"
     private const val API = "https://api.github.com/repos/$REPO/releases/latest"
     private const val PREFS = "rez_updates"
     const val CHANNEL = "rez_updates"
